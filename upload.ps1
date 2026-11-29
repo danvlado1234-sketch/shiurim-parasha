@@ -9,6 +9,7 @@ param(
     [string]$MailDelivery,
     [string]$MailTopic,
     [string]$MailDismiss,
+    [string]$MailNote,
     [switch]$AllowShrink,
     [switch]$Pause
 )
